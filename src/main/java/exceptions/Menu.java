@@ -22,7 +22,10 @@ public class Menu {
      * @throws InvalidOptionException if the given option is outside the valid range 1..3.
      */
     public void displayMenuOption(int opt) throws InvalidOptionException {
-        // TODO: In Step 3, validate opt and throw InvalidOptionException if opt < 1 || opt > 3
+        if (opt < 1 || opt > 3) {
+            throw new InvalidOptionException("The option must be between 1 and 3");
+        }
+
         System.out.println("Menu option " + opt + " selected");
     }
 
